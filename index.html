@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Zafrani Lantern - a family restaurant serving fresh Pakistani food.">
+  <title>Zafrani Lantern | Home</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <a href="index.html">Zafrani Lantern</a>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#hours">Opening Hours</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title">Fresh Pakistani Food, Cooked with Care</h1>
+      <p>Enjoy traditional flavours with your family and friends.</p>
+      <form action="#menu">
+        <button type="submit">View Menu</button>
+      </form>
+    </section>
+
+    <section id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About Us</h2>
+      <p>Zafrani Lantern is a family restaurant where every dish is prepared daily with fresh ingredients.</p>
+    </section>
+
+    <section id="menu" aria-labelledby="menu-title">
+      <h2 id="menu-title">Menu Highlights</h2>
+
+      <div class="filters" role="group" aria-label="Filter menu by category">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="starters" aria-pressed="false">Starters</button>
+        <button type="button" data-filter="mains" aria-pressed="false">Mains</button>
+        <button type="button" data-filter="desserts" aria-pressed="false">Desserts</button>
+      </div>
+
+      <article data-category="mains">
+        <h3>Chicken Biryani</h3>
+        <p>Fragrant basmati rice layered with spiced chicken.</p>
+        <p class="price">Rs. 450</p>
+      </article>
+
+      <article data-category="mains">
+        <h3>Mutton Karahi</h3>
+        <p>Tender mutton slow-cooked with tomatoes, ginger, green chillies and freshly ground black pepper, served sizzling in a traditional wok.</p>
+        <p class="price">Rs. 1,400</p>
+      </article>
+
+      <article data-category="starters">
+        <h3>Seekh Kebab</h3>
+        <p>Charcoal-grilled minced beef skewers with mint chutney.</p>
+        <p class="price">Rs. 600</p>
+      </article>
+
+      <article data-category="mains">
+        <h3>Daal Makhani</h3>
+        <p>Black lentils simmered overnight with butter and cream for a rich, smooth taste.</p>
+        <p class="price">Rs. 350</p>
+      </article>
+
+      <article data-category="starters">
+        <h3>Chicken Corn Soup</h3>
+        <p>Warm, thick soup with shredded chicken and sweet corn.</p>
+        <p class="price">Rs. 250</p>
+      </article>
+
+      <article data-category="desserts">
+        <h3>Gajar Ka Halwa</h3>
+        <p>Warm carrot dessert topped with nuts.</p>
+        <p class="price">Rs. 300</p>
+      </article>
+
+      <article data-category="desserts">
+        <h3>Kheer</h3>
+        <p>Creamy rice pudding flavoured with cardamom.</p>
+        <p class="price">Rs. 250</p>
+      </article>
+    </section>
+
+    <section id="hours" aria-labelledby="hours-title">
+      <h2 id="hours-title">Opening Hours</h2>
+      <p>Monday to Sunday: <time datetime="12:00">12:00 PM</time> to <time datetime="23:00">11:00 PM</time></p>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <h2>Contact Us</h2>
+    <address>
+      12 Lantern Lane, Multan, Pakistan<br>
+      Phone: +92 00 0000000<br>
+      Email: <a href="mailto:hello@example.com">hello@example.com</a>
+    </address>
+    <p>Open daily: <time datetime="12:00">12:00 PM</time> to <time datetime="23:00">11:00 PM</time></p>
+    <p><small>&copy; 2026 Zafrani Lantern. Practice project.</small></p>
+  </footer>
+
+</body>
+</html>
